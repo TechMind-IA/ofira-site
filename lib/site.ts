@@ -22,7 +22,7 @@ export const site = {
     nome: "TechMind",
     razaoSocial: "DIEGO SANDER MOTTA MARTINES & CIA LTDA", // igual ao cadastro do CNPJ
     cnpj: "68.449.419/0001-69",
-    endereco: "Rua Pais Leme, 215, Conjunto 1713 E 1 VG, Pinheiros, São Paulo - SP, CEP 05424-150",
+    endereco: "Rua Pais Leme, 215, Conj 1713, Pinheiros, São Paulo - SP, CEP 05424-150",
     email: "contato@ofira.app.br",
   },
 };
