@@ -27,6 +27,8 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: { card: "summary_large_image" },
+  // Verificação do domínio no portfólio da Meta (Segurança da marca → Domínios)
+  verification: { other: { "facebook-domain-verification": "uhrlh1bxu1irez280my0qe3d2w8t5d" } },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
